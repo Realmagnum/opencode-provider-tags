@@ -40,8 +40,9 @@
     "LICENSE"
   ],
   "scripts": {
-    "build": "tsc && vite build",
-    "test": "node test.js"
+    "build": "tsc && vite build && cp dist/gui-experimental.cjs gui-experimental.cjs",
+    "test": "node test.js",
+    "check:dom": "node ../opencode-plugin-dom/scripts/check-dom.mjs ."
   },
   "devDependencies": {
     "@opencode/plugin": "^2.2.5",
