@@ -24,7 +24,7 @@ When using multiple custom or local model providers in OpenCode (such as **Antig
 ## ✨ Features
 
 - **Native SolidJS Desktop Settings Page:** Integrates directly into OpenCode Desktop settings (`Cmd+,` / `Ctrl+,`) under the dedicated section **`Provider Tags (plugin)`** with an accent icon (`#9d7cd8`) and a `[Plugin]` header badge.
-- **Quick Access Gear Button:** Automatically injects a `16px` settings shortcut button in `Extensions` -> `Plugins` before the `Reload` button.
+- **Native settings entry:** The plugin's settings page appears directly in OpenCode Desktop Settings — no DOM injection into the Extensions → Plugins list.
 - **Live Preview:** A dynamic example banner updates instantly as you type tags to show how the model name will appear in the model selector.
 - **Strict Tag Validation:**
   - Length limit (max 12 characters).
@@ -59,7 +59,7 @@ Alternatively, add the path to your global `~/.config/opencode/opencode.jsonc`:
 
 ```jsonc
 {
-  "plugin": [
+  "plugins": [
     "opencode-provider-tags"
   ]
 }
@@ -71,7 +71,7 @@ Then reload OpenCode with `Ctrl+R` or `/reload`.
 
 ## 🛠️ Usage
 
-1. Open OpenCode Desktop settings (`Cmd+,` on macOS, `Ctrl+,` on Windows/Linux) or navigate via `Extensions` -> `Plugins` -> ⚙️ gear icon.
+1. Open OpenCode Desktop settings (`Cmd+,` on macOS, `Ctrl+,` on Windows/Linux) and select **Provider Tags (plugin)** in the sidebar.
 2. Select **Provider Tags (plugin)** from the sidebar.
 3. Toggle the master switch **Enable suffixes for model names**.
 4. Customize the short tag for each provider in the table, or click **Fill defaults**.
